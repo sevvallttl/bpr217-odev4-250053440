@@ -9,8 +9,8 @@ Dönem: 2026-2027 Güz
 Öğrenci Adı Soyadı: Şevval Tutal
 Öğrenci No: 250053440
 Program: Bilgisayar Programcılığı
-GitHub Kullanıcı Adı: sevvaltttl
-GitHub Repo Linki: https://github.com/sevvaltttl/bpr217-odev4-250053440
+GitHub Kullanıcı Adı: sevvallttl
+GitHub Repo Linki: https://github.com/sevvallttl/bpr217-odev4-250053440
 
 ## Çalıştırma Talimatı
 IntelliJ IDEA'da projeyi açın, `src/Main.java` dosyasına girip sol taraftaki veya üst menüdeki yeşil Run (▶) düğmesine basarak programı çalıştırın.
